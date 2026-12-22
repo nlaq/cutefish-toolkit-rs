@@ -1,0 +1,14 @@
+[package]
+name = "cutefish-toolkit"
+version = "0.1.0"
+edition = "2021"
+description = "Rust bindings for the Cutefish UI toolkit (C++20, Wayland, Skia) via cxx"
+license = "BSD-3-Clause"
+links = "cutefish-toolkit"
+build = "build.rs"
+
+[dependencies]
+cxx = "1"
+
+[build-dependencies]
+cxx-build = "1"
